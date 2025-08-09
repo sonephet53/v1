@@ -4,12 +4,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/Nu/",
+  base: "/v1/",
   plugins: [
     react(),
     tailwindcss(),
-  ],
-  build: {
-    outDir: 'dist'
-  }
+  ]
 })
